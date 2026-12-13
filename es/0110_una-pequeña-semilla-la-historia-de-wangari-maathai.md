@@ -31,7 +31,7 @@ Wangari sabía qué hacer. Les enseñó a las mujeres a plantar árboles con sem
 Con el paso del tiempo, los árboles nuevos siguieron creciendo hacia el bosque, y los ríos comenzaron a fluir nuevamente. El mensaje de Wangari se difundió por toda África. Hoy en día, millones de árboles han crecido gracias a las semillas de Wangari.
 
 ##
-Wangari había trabajado muy duro. La gente de alrededor del mundo lo notó, y le otorgaron un premio famoso. Se llama Premio Nobel de la Paz ella fue la primera mujer africana en recibirlo.
+Wangari había trabajado muy duro. La gente de alrededor del mundo lo notó, y le otorgaron un premio famoso. Se llama Premio Nobel de la Paz, y ella fue la primera mujer africana en recibirlo.
 
 ##
 Wangari murió el año 2011, pero la podemos recordar cada vez que miramos un hermoso árbol.
